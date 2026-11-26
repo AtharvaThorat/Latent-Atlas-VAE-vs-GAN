@@ -139,8 +139,8 @@ With the weights frozen, the input `z` itself becomes the thing to optimize:
 ## Quickstart
 
 ```bash
-git clone https://github.com/AtharvaThorat/latent-atlas.git
-cd latent-atlas
+git clone https://github.com/AtharvaThorat/latent-atlas-vae-vs-gan.git
+cd latent-atlas-vae-vs-gan
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 pytest -q           # shape and objective checks, CPU, a few seconds
