@@ -139,7 +139,7 @@ With the weights frozen, the input `z` itself becomes the thing to optimize:
 ## Quickstart
 
 ```bash
-git clone https://github.com/<your-username>/latent-atlas.git
+git clone https://github.com/AtharvaThorat/latent-atlas.git
 cd latent-atlas
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
@@ -217,4 +217,4 @@ Built while studying deep learning at USC. The DCGAN design follows [Radford et 
 
 ---
 
-<sub>Built by **Atharva Thorat** · MS Computer Science @ USC</sub>
+<sub>Built by **Atharva Thorat** · [@AtharvaThorat](https://github.com/AtharvaThorat) · MS Computer Science @ USC</sub>
