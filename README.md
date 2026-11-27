@@ -139,8 +139,8 @@ With the weights frozen, the input `z` itself becomes the thing to optimize:
 ## Quickstart
 
 ```bash
-git clone https://github.com/AtharvaThorat/latent-atlas-vae-vs-gan.git
-cd latent-atlas-vae-vs-gan
+git clone https://github.com/AtharvaThorat/Latent-Atlas-VAE-vs-GAN.git
+cd Latent-Atlas-VAE-vs-GAN
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 pytest -q           # shape and objective checks, CPU, a few seconds
@@ -184,7 +184,7 @@ The original experiments, with every output, are in [`notebooks/`](notebooks). B
 ## Repository structure
 
 ```
-latent-atlas/
+Latent-Atlas-VAE-vs-GAN/
 ├── latent_atlas/
 │   ├── vae.py          # Encoder, Decoder, AutoEncoder, VAE, kl_divergence, interpolate
 │   └── dcgan.py        # Generator, Discriminator, DCGAN (train_gan, actmax, reconstruct)
